@@ -1,6 +1,7 @@
 # src/models/ocr_model.py
 import torch
 import torch.nn as nn
+from typing import List, Tuple
 
 class CRNN(nn.Module):
     """CNN + LSTM + CTC model for OCR (CRNN architecture)."""
